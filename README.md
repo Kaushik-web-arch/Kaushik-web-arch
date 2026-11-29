@@ -104,17 +104,17 @@ Agentic SDR workflow where specialized Gemini and Groq agents generate outreach 
 
 This index is generated automatically from my public GitHub repositories that contain a README. Featured projects stay pinned above; newly published projects appear here automatically.
 
+#### [Trimstack](https://github.com/Kaushik-web-arch/Trimstack-)
+Trimstack helps a team review its software subscriptions before the next renewal. It brings costs, licensed seats and renewal dates into one workspace, then uses Gemini to suggest where…
+
+`Public repository` · `TypeScript` · [View repository](https://github.com/Kaushik-web-arch/Trimstack-)
+
+---
+
 #### [Battery Monitoring App](https://github.com/Kaushik-web-arch/Battery-Monitoring-App)
 An Android app that measures how much battery a phone loses while its screen is off. It shows the battery level before and after each session, the elapsed time, and the estimated drain in…
 
 `Public repository` · `Kotlin` · [View repository](https://github.com/Kaushik-web-arch/Battery-Monitoring-App)
-
----
-
-#### [Ghost Drain Hunter](https://github.com/Kaushik-web-arch/DAEMON-HOUR)
-Ghost Drain Hunter records the battery level when the screen turns off and when it turns on again. It calculates the battery percentage points lost per hour, compares the result with a…
-
-`Public repository` · [View repository](https://github.com/Kaushik-web-arch/DAEMON-HOUR)
 
 ---
 
