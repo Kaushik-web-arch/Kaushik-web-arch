@@ -10,94 +10,34 @@
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/Kaushik-web-arch"><b>GitHub</b></a>
 
-<br><br>
-
-<h3><code>kaushik@github:~$ whoami</code></h3>
-
-<img src="./assets/info-card.svg" width="640" alt="Kaushik Santhosh terminal-style profile card" />
-
-<br>
-
-<img src="./assets/kaushik-ascii.svg" width="180" alt="Animated ASCII portrait of Kaushik Santhosh" />
-
 </div>
 
-### `kaushik@github:~$ ls ./featured-projects`
+I’m a Computer Science (Data Science) undergraduate focused on building practical tools with Python, data, and LLMs. Below are the projects I’d start with if you want to review my work.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected projects
 
-#### 01 · Zen Sports & Fitness
-Paid client project delivered for a sports academy. The system manages student records, belt gradings, and certificate issuance.
+### Client work
 
-`Streamlit` · `SQLAlchemy` · `Supabase`
+**Zen Sports & Fitness** · Paid client project  
+I built and delivered an admin tool for a sports academy to manage student records, belt gradings, and certificate issuance. Built with Streamlit and SQLAlchemy.
 
-</td>
-<td width="50%" valign="top">
+### AI and data projects
 
-#### [02 · AI Research Agent](https://github.com/Kaushik-web-arch/ai-research-agent)
-Agentic research workspace that plans focused searches, gathers live web evidence, and produces structured source-backed reports with local caching.
+| Project | What you can review |
+| --- | --- |
+| [AI Research Agent](https://github.com/Kaushik-web-arch/ai-research-agent) | Python and Gemini research workflow that plans searches, gathers web evidence, and generates a source-backed Markdown report. |
+| [Sentinel / SIH26103](https://github.com/Kaushik-web-arch/sih103) | My continuation of a team project that turns monthly infrastructure reports into searchable records, project histories, and evidence-backed change alerts. The alerts are observations, not forecasts. |
+| [AI Digital Twin](https://github.com/Kaushik-web-arch/ai-digital-twin) | Co-built a Gradio and Gemini assistant that answers questions about my background and projects from profile context. |
+| [Multi-Model SDR Outreach Agent](https://github.com/Kaushik-web-arch/Multi-model-sdr-outreach-agent) | Python prototype that compares outreach drafts across models and routes the selected draft through human review. |
+| [FinSight](https://github.com/Kaushik-web-arch/finsight-personal-finance-intelligence) | Local Streamlit finance tracker and educational data-science pipeline. |
+| [TrimStack](https://github.com/Kaushik-web-arch/Trimstack-) | TypeScript and Next.js workspace for reviewing software costs, licensed seats, and upcoming renewals. |
 
-`Agentic AI` · `Gemini API` · `Python`
+### Other software projects
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [03 · Sentinel (SIH26103)](https://github.com/Kaushik-web-arch/sih103)
-Team project that turns monthly government infrastructure reports into searchable project records, progress histories, and portfolio comparisons.
-
-`React` · `FastAPI` · `PostgreSQL`
-
-</td>
-<td width="50%" valign="top">
-
-#### [04 · Battery Monitoring App](https://github.com/Kaushik-web-arch/Battery-Monitoring-App)
-Android hackathon app that measures screen-off battery drain, flags sessions above a user-set threshold, and saves recent readings on the device.
-
-`Kotlin` · `Jetpack Compose` · `Android SDK`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [05 · AI Digital Twin](https://github.com/Kaushik-web-arch/ai-digital-twin)
-Context-grounded personal AI assistant that uses professional profile information with Gemini to answer questions about my background and projects.
-
-`LLMs` · `Gemini API` · `Python`
-
-</td>
-<td width="50%" valign="top">
-
-#### [06 · FinSight](https://github.com/Kaushik-web-arch/finsight-personal-finance-intelligence)
-Personal-finance intelligence product spanning data ingestion, EDA, decision support, forecasting, risk classification, and anomaly detection.
-
-`Machine Learning` · `Streamlit` · `Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [07 · Student Placement Portal](https://github.com/Kaushik-web-arch/student-placement-porta)
-Full-stack placement management system that keeps student records, placement drives, attendance, eligibility, and student access synchronized.
-
-`Flask` · `MySQL` · `Python`
-
-</td>
-<td width="50%" valign="top">
-
-#### [08 · Multi-Model SDR Outreach Agent](https://github.com/Kaushik-web-arch/Multi-model-sdr-outreach-agent)
-Agentic SDR workflow where specialized Gemini and Groq agents generate outreach approaches, a manager agent evaluates the drafts, and the selected email moves through human review to Gmail delivery.
-
-`Agentic AI` · `Gemini` · `Groq` · `Gradio` · `Python`
-
-</td>
-</tr>
-</table>
+| Project | What you can review |
+| --- | --- |
+| [Ghost Drain Hunter](https://github.com/Kaushik-web-arch/Battery-Monitoring-App) | Kotlin and Compose hackathon team project. I worked on Android monitoring, local session storage, and integration. |
+| [Student Placement Portal](https://github.com/Kaushik-web-arch/student-placement-porta) | Flask and MySQL mini project with administrator and student workflows for records, drives, and attendance. |
 
 <!-- PROJECTS_AUTO_START -->
 ### `kaushik@github:~$ ls ./all-projects`
@@ -161,9 +101,13 @@ Infrastructure project monitoring from monthly government reports. Sentinel turn
 
 <div align="center">
 
+<h3>About me and contributions</h3>
+
+<img src="./assets/info-card.svg" width="530" alt="Kaushik Santhosh terminal-style profile card" />
+
 <br>
 
-<h3><code>kaushik@github:~$ ./contributions.sh</code></h3>
+<img src="./assets/kaushik-ascii.svg" width="155" alt="Animated ASCII portrait of Kaushik Santhosh" />
 
 <img src="./assets/contrib-heatmap.svg" width="860" alt="Kaushik's live GitHub contribution heatmap" />
 
