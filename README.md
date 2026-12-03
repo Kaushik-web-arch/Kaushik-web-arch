@@ -44,57 +44,57 @@ I built and delivered an admin tool for a sports academy to manage student recor
 
 This index is generated automatically from my public GitHub repositories that contain a README. Featured projects stay pinned above; newly published projects appear here automatically.
 
-#### [Trimstack](https://github.com/Kaushik-web-arch/Trimstack-)
-Trimstack helps a team review its software subscriptions before the next renewal. It brings costs, licensed seats and renewal dates into one workspace, then uses Gemini to suggest where…
+#### [TrimStack](https://github.com/Kaushik-web-arch/Trimstack-)
+TrimStack is a software subscription review dashboard. It helps a team answer three questions before renewals: what are we paying for, where might tools or seats overlap, and what should…
 
 `Public repository` · `TypeScript` · [View repository](https://github.com/Kaushik-web-arch/Trimstack-)
 
 ---
 
-#### [Battery Monitoring App](https://github.com/Kaushik-web-arch/Battery-Monitoring-App)
-An Android app that measures how much battery a phone loses while its screen is off. It shows the battery level before and after each session, the elapsed time, and the estimated drain in…
+#### [Ghost Drain Hunter | Android Battery Monitoring](https://github.com/Kaushik-web-arch/Battery-Monitoring-App)
+An offline Android app for measuring battery loss while the screen is off. Start monitoring, lock the phone, and wake it later to see how many percentage points the device lost per hour.
 
 `Public repository` · `Kotlin` · [View repository](https://github.com/Kaushik-web-arch/Battery-Monitoring-App)
 
 ---
 
-#### [AI Digital Twin — Kaushik Santhosh](https://github.com/Kaushik-web-arch/ai-digital-twin) · **Featured**
-A personal AI assistant that acts as a conversational representation of my professional profile. It uses my résumé/profile context together with Google&#x27;s Gemini model to answer questions…
+#### [AI Digital Twin](https://github.com/Kaushik-web-arch/ai-digital-twin) · **Featured**
+A conversational portfolio for Kaushik Santhosh. Visitors can ask about projects, skills and experience instead of searching through a résumé. Built as a collaborative academic…
 
 `Public repository` · `Python` · [View repository](https://github.com/Kaushik-web-arch/ai-digital-twin)
 
 ---
 
-#### [📈 FinSight — Intelligent Personal Finance Tracker](https://github.com/Kaushik-web-arch/finsight-personal-finance-intelligence) · **Featured**
-A local personal finance application with a Streamlit interface and an educational data-science pipeline. It goes beyond CRUD: data ingestion → feature engineering → EDA → decision support…
+#### [FinSight | Personal Finance Dashboard](https://github.com/Kaushik-web-arch/finsight-personal-finance-intelligence) · **Featured**
+FinSight turns a local transaction ledger into a monthly spending plan. Its central question is: How much can I still spend after setting aside my savings goal and unpaid recurring bills?…
 
 `Public repository` · `Python` · [View repository](https://github.com/Kaushik-web-arch/finsight-personal-finance-intelligence)
 
 ---
 
 #### [Multi-Model SDR Outreach Agent](https://github.com/Kaushik-web-arch/Multi-model-sdr-outreach-agent)
-A focused agentic AI mini project that explores how multiple LLMs can work together inside an automated sales outreach workflow.
+A Gradio prototype for comparing three sales email drafts, choosing one and editing it before sending. The part I wanted to test was orchestration: multiple model outputs, a separate…
 
 `Public repository` · `Python` · [View repository](https://github.com/Kaushik-web-arch/Multi-model-sdr-outreach-agent)
 
 ---
 
-#### [Student Placement Portal](https://github.com/Kaushik-web-arch/student-placement-porta) · **Featured**
-A full-stack placement management application that keeps student records, placement drives, attendance, eligibility, and student access synchronized between dedicated administrator and…
+#### [Placement Studio](https://github.com/Kaushik-web-arch/student-placement-porta) · **Featured**
+A campus placement portal for two groups who need to see the same process from different sides. Students can tell which drives they qualify for and where their applications stand . The…
 
 `Public repository` · `Python` · [View repository](https://github.com/Kaushik-web-arch/student-placement-porta)
 
 ---
 
 #### [AI Research Agent](https://github.com/Kaushik-web-arch/ai-research-agent) · **Featured**
-An agentic research workspace that converts a question into a structured, source-backed Markdown report. The application plans focused searches, collects current web evidence, extracts…
+A local Gradio workspace that turns a research question into a Markdown brief. Gemini plans the searches and writes the report; DDGS gathers web results and excerpts. I built it to make…
 
 `Public repository` · `Python` · [View repository](https://github.com/Kaushik-web-arch/ai-research-agent)
 
 ---
 
-#### [Sih103](https://github.com/Kaushik-web-arch/sih103)
-Infrastructure project monitoring from monthly government reports. Sentinel turns reported project records into searchable snapshots, monthly history, portfolio comparisons, and…
+#### [SIH103 | Infrastructure project monitoring](https://github.com/Kaushik-web-arch/sih103)
+This project turns monthly government infrastructure reports into a searchable workspace for comparing project costs, progress, and target dates. It is Kaushik Santhosh&#x27;s continuation of…
 
 `Public repository` · `Python` · [View repository](https://github.com/Kaushik-web-arch/sih103)
 <!-- PROJECTS_AUTO_END -->
